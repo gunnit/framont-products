@@ -14,6 +14,7 @@ what is served.
 | `it/fondi/`, `it/amc/`, `it/eti/`, `it/deals/` | Italian category overviews and product sources |
 | `compare/`, `structure/`, `glossary/` | Utility routes (English) |
 | `it/confronto/`, `it/struttura/`, `it/glossario/` | Utility routes (Italian) |
+| `assets/factsheets/` | Product fact sheets (PDF), one file per edition |
 | `data/aeo-sources.json` | Evidence registry backing every sourced claim |
 | `docs/editorial-and-review-policy.md` | Byline, review, sourcing and correction policy |
 | `scripts/validate_aeo_content.py` | Citation-readiness validator |
@@ -47,6 +48,24 @@ Two rules that the validator enforces and that are easy to forget:
 Full policy: [`docs/editorial-and-review-policy.md`](docs/editorial-and-review-policy.md).
 Product-language publishing and tracking checks:
 [`docs/analytics-and-search-maintenance.md`](docs/analytics-and-search-maintenance.md).
+
+## Fact sheets
+
+Product fact sheets live in `assets/factsheets/`, one PDF per edition, named
+`<product>-factsheet-<yyyy>-<mm>-<lang>.pdf`. Only the retail edition supplied by
+FRAMONT is published here: a page reserved for professional investors never goes in.
+
+A fact sheet is linked from two places, and a new edition updates both in the same
+pull request:
+
+1. the product record in `index.html` (`factsheetUrl` and `factsheetLabel`), which
+   adds the link to the product's Key Documents in the platform;
+2. the `#factsheet` card in the Documentation section of the authored IT product
+   page (for example `it/eti/value-edge-snowwhite/index.html`), followed by
+   `python3 scripts/generate_product_locales.py` to regenerate the English page.
+
+Keep superseded editions in the folder unless FRAMONT asks for them to be removed,
+so that links already shared keep working.
 
 ## Validation
 
