@@ -406,7 +406,7 @@
   <ul>
     <li><a href="/it/eti/heraklit-strategy/">HERAKLIT Strategy ETI</a> — listed on Börse Stuttgart, issued by iMaps ETI AG; systematic Nasdaq-100 strategy developed by Marcus Schmieke, a risk-regime model allocating daily between a daily leveraged Nasdaq-100 ETF and cash, minimum €100. ISIN DE000AMC0D44</li>
     <li><a href="https://techmegatrend.framontmanagement.com/">Tech Megatrend Tactical ETI</a> — ISIN DE000AMC0D85</li>
-    <li><a href="/it/eti/value-edge-snowwhite/">Snow White — Value Edge ETI</a> — listed on Börse Stuttgart, issued by iMaps ETI AG; discretionary multi-market long/short strategy (SnowWhite) developed by Giovanni Zibordi, up to 50 positions with a 2% stop per position, minimum €100. ISIN DE000AMC0BZ5. <a href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-10-it.pdf">Fact sheet (PDF, Italian)</a></li>
+    <li><a href="/it/eti/value-edge-snowwhite/">Snow White — Value Edge ETI</a> — listed on Börse Stuttgart, issued by iMaps ETI AG; discretionary multi-market long/short strategy (SnowWhite) developed by Giovanni Zibordi, up to 50 positions with a 2% stop per position, minimum €100. ISIN DE000AMC0BZ5. <a href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf">Fact sheet, November 2026 (PDF)</a></li>
     <li>IVN Global ETI — ISIN DE000AMC0DX6, actively managed global long/short strategy</li>
     <li><a href="/it/eti/erere-quant-income/">Erere Quant Income ETI</a> — listed on Börse Stuttgart, issued through an iMaps Capital Markets segregated cell; systematic options-income strategy on US equities and ETFs, cash secured and unleveraged, minimum €100. ISIN DE000AMC0EJ3</li>
     <li><a href="/it/amc/noctiluca-capital/">Noctiluca Capital AMC</a> — ISIN CH1554882477, actively managed certificate issued through an Expand2 Issuer PCC protected cell on GenTwo; systematic breakout and trend-following on eight listed futures markets, 1% target risk per trade, 200% maximum exposure, EUR, minimum 10 certificates (professional investors). <a href="/assets/termsheets/framont-noctiluca-amc-termsheet.pdf">Term sheet (PDF)</a></li>
@@ -2407,8 +2407,8 @@ class Component extends DCLogic {
         { id: "eti-lcinvest", name: "Snow White — Value Edge ETI", isin: "DE000AMC0BZ5", assetClass: "Discretionary Long/Short", currency: "EUR", minSub: 100, minLabel: { en: "€100", it: "€100" }, open: true, active: true,
           landingUrl: "/it/eti/value-edge-snowwhite/",
           // Fact sheet: replace the file and the label together when a new edition arrives (see README).
-          factsheetUrl: "/assets/factsheets/value-edge-snowwhite-factsheet-2026-10-it.pdf",
-          factsheetLabel: { en: "Fact sheet, October 2026 (PDF, Italian)", it: "Fact sheet, ottobre 2026 (PDF)" },
+          factsheetUrl: { en: "/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf", it: "/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-it.pdf" },
+          factsheetLabel: { en: "Fact sheet, November 2026 (PDF)", it: "Fact sheet, novembre 2026 (PDF)" },
           subscribeUrl: "",
           cmp: { wrapper: { en: "Listed exchange traded instrument, issue price EUR 100", it: "Exchange traded instrument quotato, prezzo di emissione EUR 100" },
             short: { en: "Discretionary multi-market long/short: up to 50 positions across equities, index and bond futures, options, currencies and commodities; 2% stop per position", it: "Long/short discrezionale multi-mercato: fino a 50 posizioni su azioni, futures su indici e bond, opzioni, valute e materie prime; stop al 2% per posizione" },
@@ -3703,7 +3703,7 @@ class Component extends DCLogic {
       metricLabel: loc(ap.metricLabel), metricValue: loc(ap.metricValue),
       landingUrl: landingUrl(ap),
       termsheetUrl: ap.termsheetUrl || "",
-      factsheetUrl: ap.factsheetUrl || "",
+      factsheetUrl: loc(ap.factsheetUrl) || "",
       factsheetLabel: loc(ap.factsheetLabel) || t.modal.factsheetLink,
       facts: (ap.facts || []).map((f) => ({ label: loc(f.label), value: loc(f.value) }))
     } : {};

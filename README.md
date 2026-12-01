@@ -52,13 +52,15 @@ Product-language publishing and tracking checks:
 ## Fact sheets
 
 Product fact sheets live in `assets/factsheets/`, one PDF per edition, named
-`<product>-factsheet-<yyyy>-<mm>-<lang>.pdf`. Only the retail edition supplied by
+`<product>-factsheet-<yyyy>-<mm>-<lang>.pdf`. When FRAMONT sends both languages, the IT page
+links the IT file and the EN page the EN file. Only the retail edition supplied by
 FRAMONT is published here: a page reserved for professional investors never goes in.
 
 A fact sheet is linked from two places, and a new edition updates both in the same
 pull request:
 
-1. the product record in `index.html` (`factsheetUrl` and `factsheetLabel`), which
+1. the product record in `index.html` (`factsheetUrl` and `factsheetLabel`, each a
+   plain string or an `{ en, it }` pair when both languages exist), which
    adds the link to the product's Key Documents in the platform;
 2. the `#factsheet` panel in the Documentation section of the authored IT product
    page (for example `it/eti/value-edge-snowwhite/index.html`): the PDF link and
