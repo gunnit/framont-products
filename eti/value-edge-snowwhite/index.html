@@ -162,7 +162,7 @@
           "name": "Is there performance data to rely on?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No performance data is published on this page. Value Edge is newly issued and has no track record of its own. The strategy was however developed and verified on orders actually executed in the market rather than on a theoretical backtest: the supporting documentation, including the data perimeter, the calculation methodology and the warnings, is provided by FRAMONT on request together with the KID and the prospectus."
+            "text": "Performance data is not shown on this page but in the monthly fact sheet, with the related warnings; data for periods under 12 months is not representative. Value Edge has a short history: it has been operating since November 2025 and has applied the SnowWhite strategy since 15 September 2026. The strategy was however developed and verified on orders actually executed in the market rather than on a theoretical backtest: the supporting documentation, including the data perimeter, the calculation methodology and the warnings, is provided by FRAMONT on request together with the KID and the prospectus."
           }
         },
         {
@@ -708,6 +708,43 @@ input[type=range]::-moz-range-thumb{
 .doc p{font-size:.86rem;line-height:1.7;color:var(--muted)}
 .doc a{font-family:var(--sans);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--navy);border-bottom:1px solid var(--orange);padding-bottom:3px;width:fit-content}
 .doc a:hover{color:var(--orange-ink)}
+/* ---------- Fact sheet feature + subscription ---------- */
+.fs{margin-top:30px;display:grid;background:var(--navy);color:#fff;border-left:4px solid var(--orange);overflow:hidden;scroll-margin-top:90px}
+.fs-art{position:relative;display:flex;align-items:center;justify-content:center;padding:34px 24px 26px;background:radial-gradient(120% 90% at 30% 20%,var(--navy-2) 0%,var(--navy-ink) 75%)}
+.fs-stack{position:relative;width:118px;aspect-ratio:210/297}
+.fs-pg{position:absolute;inset:0;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:6px;padding:12px 11px}
+.fs-pg.back{transform:translate(14px,-12px) rotate(4deg);opacity:.55}
+.fs-pg .bar{height:12px;background:var(--navy);margin:-12px -11px 4px;border-bottom:2px solid var(--orange)}
+.fs-pg .ln{height:3px;background:#DCDDDF;border-radius:2px}
+.fs-pg .ln.s{width:62%}.fs-pg .ln.m{width:84%}
+.fs-pg .ch{flex:1;display:flex;align-items:flex-end;gap:4px;padding-top:6px;border-bottom:1px solid #DCDDDF}
+.fs-pg .ch i{flex:1;background:var(--navy-2);opacity:.85}
+.fs-pg .ch i:nth-child(3n){background:var(--orange)}
+.fs-pdf{position:absolute;right:-12px;bottom:-10px;background:var(--orange);color:var(--navy-ink);font-family:var(--sans);font-weight:600;font-size:.62rem;letter-spacing:.12em;padding:5px 8px}
+.fs-body{padding:clamp(24px,4.5vw,40px);display:grid;gap:14px;align-content:center}
+.fs-k{font-family:var(--sans);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-l)}
+.fs-body h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.2;color:#fff}
+.fs-body p{font-size:.9rem;line-height:1.75;color:rgba(255,255,255,.80);max-width:60ch}
+.fs-meta{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:2px 0 0}
+.fs-meta li{font-family:var(--sans);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.24);padding:6px 10px}
+.fs-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:6px}
+.fs-btn{font-family:var(--sans);font-size:.72rem;letter-spacing:.10em;text-transform:uppercase;font-weight:600;background:var(--orange);color:var(--navy-ink);padding:15px 22px;min-height:48px;display:inline-flex;align-items:center;gap:10px;transition:background .2s}
+.fs-btn:hover{background:var(--orange-l)}
+.fs-btn svg{width:16px;height:16px}
+.fs-up{font-size:.78rem;color:rgba(255,255,255,.68)}
+.fs-up a{color:rgba(255,255,255,.9);text-decoration:underline;text-underline-offset:3px}
+.fs-up a:hover{color:#fff}
+.fs-fine{font-size:.74rem!important;line-height:1.65!important;color:rgba(255,255,255,.60)!important;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.sub{margin-top:14px;display:grid;gap:18px;background:var(--orange-soft);border:1px solid var(--rule);border-left:4px solid var(--orange);padding:clamp(22px,4vw,32px)}
+.sub-k{font-family:var(--sans);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:8px}
+.sub h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.2rem,2.8vw,1.45rem);line-height:1.25;color:var(--ink);margin-bottom:10px}
+.sub p{font-size:.88rem;line-height:1.75;color:var(--body)}
+.sub-act{display:grid;gap:8px;justify-items:start}
+.sub-btn{font-family:var(--sans);font-size:.72rem;letter-spacing:.10em;text-transform:uppercase;font-weight:500;background:var(--navy);color:#fff;padding:15px 22px;min-height:48px;display:inline-flex;align-items:center;gap:10px;transition:background .2s}
+.sub-btn:hover{background:var(--navy-2)}
+.sub-btn svg{width:16px;height:16px}
+.sub-mail{font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
+.sub-mail a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
 .docs-note{margin-top:22px;font-size:.86rem;line-height:1.8;background:var(--paper-2);border:1px solid var(--rule);padding:20px}
 .docs-note a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
 
@@ -874,6 +911,9 @@ footer{background:var(--navy-ink);color:rgba(255,255,255,.62);padding:clamp(36px
   .envs{grid-template-columns:repeat(3,1fr)}
   .aud{grid-template-columns:1fr 1fr}
   .docs{grid-template-columns:repeat(3,1fr)}
+  .fs{grid-template-columns:240px 1fr}
+  .fs-art{padding:40px 28px}
+  .sub{grid-template-columns:1.3fr 1fr;align-items:center}
   .fr-grid{grid-template-columns:1fr 1fr}
   .cta-grid{grid-template-columns:1fr 1fr}
   .tables{grid-template-columns:1fr 1fr}
@@ -1208,7 +1248,7 @@ span.t-en{display:none}
 <h1>Value Edge <em>SnowWhite Strategy</em></h1>
 <p class="hero-claim">A result built so that it does not depend on the direction of equity markets. It can be positioned short as well as long.</p>
 <p class="hero-lede">Value Edge is a segregated portfolio that hosts the SnowWhite strategy, developed by Giovanni Zibordi. Trading is discretionary and spread across many small positions: shares from several countries held both long and short, futures on equity indices and government bonds, options, currencies and commodities. Positions offset each other and sit on different time horizons, which is why the strategy can use leverage while remaining lightly concentrated.</p>
-<p class="hero-note">Leverage amplifies losses as well as gains. The instrument is newly issued and has no track record of its own. Capital is at risk and you may lose the full amount invested.</p>
+<p class="hero-note">Leverage amplifies losses as well as gains. The instrument has a short history and has applied the SnowWhite strategy since 15 September 2026. Capital is at risk and you may lose the full amount invested.</p>
 <div class="btns">
 <a class="btn btn-1" href="#contact">Request the documentation</a>
 <a class="btn btn-2" href="#regimes">How the book is built</a>
@@ -1300,7 +1340,7 @@ span.t-en{display:none}
 <li>Giovanni Zibordi developed the SnowWhite strategy and transmits orders under a Trading Authority. He is not the manager of the instrument and does not provide investment advice.</li>
 <li>Trading is discretionary, multi market and long and short, with up to 50 simultaneous positions across shares, index and government bond futures, options, currencies and commodities.</li>
 <li>The quantitative rule in force is the exit from a losing position once its impact on account value reaches 2%. The maximum drawdown stated as acceptable is 13% and the binding exposure limit in the mandate is 300%.</li>
-<li>Value Edge is newly issued and has no track record of its own. No past performance data is published on this page. Capital is at risk and the loss can extend to the entire amount invested.</li>
+<li>Value Edge has a short history: it has been operating since November 2025 and has applied the SnowWhite strategy since 15 September 2026. Performance data is not shown on this page but in the monthly fact sheet, with the related warnings; data for periods under 12 months is not representative. Capital is at risk and the loss can extend to the entire amount invested.</li>
 </ul>
 <p class="small">The Key Information Document and the prospectus, provided by FRAMONT on request, are the only binding sources on costs, risks and instrument identifiers.</p>
 </div>
@@ -1419,7 +1459,7 @@ span.t-en{display:none}
 </div>
 <div class="rk-sum">
 <h3 class="h4">What this page does not present</h3>
-<p>Value Edge is newly issued and has no track record of its own: no past performance data is published on this page. The documentation supporting the development of the strategy, including the data perimeter, the calculation methodology and the related warnings, is provided by FRAMONT on request together with the Key Information Document and the prospectus. The instrument operates inside a regulated structure, with its own costs, mandate limits and controls, which can produce results different from any previous operating experience. <b>Past results, however calculated, are not a reliable indicator of future results. Capital is at risk.</b></p>
+<p>Value Edge has a short history: it has been operating since November 2025 and has applied the SnowWhite strategy since 15 September 2026. Performance data is not shown on this page but in the monthly fact sheet, with the related warnings; data for periods under 12 months is not representative. The documentation supporting the development of the strategy, including the data perimeter, the calculation methodology and the related warnings, is provided by FRAMONT on request together with the Key Information Document and the prospectus. The instrument operates inside a regulated structure, with its own costs, mandate limits and controls, which can produce results different from any previous operating experience. <b>Past results, however calculated, are not a reliable indicator of future results. Capital is at risk.</b></p>
 </div>
 </div>
 </section>
@@ -1510,7 +1550,7 @@ span.t-en{display:none}
 <li>Read the Key Information Document in full, requesting it from FRAMONT</li>
 <li>Read the prospectus, including the cost and risk sections</li>
 <li>Check how this position sits within your overall portfolio</li>
-<li>Consider that the instrument has no track record of its own yet</li>
+<li>Consider that the instrument has a short history and has applied the SnowWhite strategy only since 15 September 2026</li>
 <li>Speak to a licensed independent adviser if anything is unclear</li>
 </ul>
 </div>
@@ -1527,6 +1567,25 @@ span.t-en{display:none}
 <span class="tag"><i>08</i>Documentation</span>
 <h2 class="h-sec" id="h-docs">Everything binding comes from FRAMONT</h2>
 <p class="lede" style="margin-top:18px">This page is a marketing communication. It is not an official source of instrument documentation.</p>
+<article aria-labelledby="h-factsheet" class="fs rv" id="factsheet">
+<div aria-hidden="true" class="fs-art"><div class="fs-stack"><div class="fs-pg back"></div><div class="fs-pg"><div class="bar"></div><div class="ln m"></div><div class="ln s"></div><div class="ch"><i style="height:38%"></i><i style="height:52%"></i><i style="height:30%"></i><i style="height:64%"></i><i style="height:46%"></i><i style="height:80%"></i></div><div class="ln m"></div><div class="ln"></div><div class="ln s"></div></div><span class="fs-pdf">PDF</span></div></div>
+<div class="fs-body">
+<div class="fs-k">Monthly fact sheet</div>
+<h3 id="h-factsheet">Value Edge on two pages</h3>
+<p>The strategy, key data, NAV history and monthly returns, risk rules and main risks, with all the warnings. The fact sheet is updated every month.</p>
+<ul class="fs-meta">
+<li>November 2026</li>
+<li>Data as of 30/11/2026</li>
+<li>2 pages · 148 KB</li>
+<li>In English</li>
+</ul>
+<div class="fs-cta">
+<a class="fs-btn" href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download the fact sheet</a>
+<span class="fs-up">Previous edition: <a href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-10-it.pdf" rel="noopener" target="_blank">October 2026 (PDF, Italian)</a></span>
+</div>
+<p class="fs-fine">Marketing communication. Past returns are not indicative of future returns and data for periods under 12 months is not representative. The fact sheet does not replace the KID or the prospectus. Capital is at risk.</p>
+</div>
+</article>
 <div class="docs">
 <article class="doc rv">
 <div class="doc-k">Required reading</div>
@@ -1547,6 +1606,17 @@ span.t-en{display:none}
 <a href="#contact">Contact FRAMONT</a>
 </article>
 </div>
+<article aria-labelledby="h-subscribe" class="sub rv" id="subscribe">
+<div>
+<div class="sub-k">How to subscribe</div>
+<h3 id="h-subscribe">Through Banca Finnat, with FRAMONT</h3>
+<p>Value Edge can be subscribed through Banca Finnat, using FRAMONT's order reception and transmission service. To buy it through FRAMONT, write to FRAMONT: you will receive the steps to follow and the documents to read before investing, starting with the KID.</p>
+</div>
+<div class="sub-act">
+<a class="sub-btn" href="mailto:gianluigi.montagner@framontmanagement.com?subject=Sottoscrizione%20Value%20Edge%20tramite%20Banca%20Finnat"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect height="14" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>Email FRAMONT</a>
+<span class="sub-mail"><a href="mailto:gianluigi.montagner@framontmanagement.com?subject=Sottoscrizione%20Value%20Edge%20tramite%20Banca%20Finnat">gianluigi.montagner@framontmanagement.com</a></span>
+</div>
+</article>
 <p class="docs-note"><b>Official source.</b> For the ISIN, the KID, the prospectus, subscription details and valuation information, contact FRAMONT &amp; Partners Management Ltd at <a href="mailto:gianluigi.montagner@framontmanagement.com">gianluigi.montagner@framontmanagement.com</a>. FRAMONT &amp; Partners Management Ltd is authorised and regulated by the Malta Financial Services Authority.</p>
 </div>
 </section>
@@ -1566,7 +1636,7 @@ span.t-en{display:none}
 <div class="rk"><h3 class="h4"><i>R7</i>Discretion</h3><p>With no system automatically determining the choices, the outcome depends on the judgement of the person trading, whose timing and direction can be wrong.</p></div>
 <div class="rk"><h3 class="h4"><i>R8</i>Number of positions</h3><p>A book with many simultaneous positions carries higher trading costs, greater operational complexity and more points where execution can go wrong.</p></div>
 <div class="rk"><h3 class="h4"><i>R9</i>Correlation</h3><p>Offsetting between positions in different markets holds as long as those markets move independently. In stressed conditions correlations tend to rise and the diversification benefit shrinks.</p></div>
-<div class="rk"><h3 class="h4"><i>R10</i>No instrument track record</h3><p>Value Edge is newly issued and has no track record of its own. The operating experience behind the development of the strategy relates to a context different from that of the instrument, which has its own costs, mandate limits and controls, and does not anticipate future performance.</p></div>
+<div class="rk"><h3 class="h4"><i>R10</i>Short instrument history</h3><p>Value Edge has a short history: it has been operating since November 2025 and has applied the SnowWhite strategy since 15 September 2026. The operating experience behind the development of the strategy relates to a context different from that of the instrument, which has its own costs, mandate limits and controls, and does not anticipate future performance.</p></div>
 <div class="rk"><h3 class="h4"><i>R11</i>Liquidity and trading</h3><p>Under abnormal market conditions the bid ask spread can widen materially and liquidity can be reduced.</p></div>
 <div class="rk"><h3 class="h4"><i>R12</i>Counterparty and operations</h3><p>The instrument depends on the issuer, the broker and the service providers. A failure at any of them can affect value or access to the position.</p></div>
 <div class="rk"><h3 class="h4"><i>R13</i>Conflict of interest</h3><p>The strategy developer receives a share of the performance fee generated by the portfolio. This can create an incentive to take more risk. The mitigation lies in the mandate limits and in the manager's suspension powers.</p></div>
@@ -1608,7 +1678,7 @@ span.t-en{display:none}
 </details>
 <details id="faq-performance">
 <summary>Is there performance data to rely on?</summary>
-<div class="ans"><p>No performance data is published on this page. Value Edge is newly issued and has no track record of its own. The strategy was however developed and verified on orders actually executed in the market rather than on a theoretical backtest: the supporting documentation, including the data perimeter, the calculation methodology and the warnings, is provided by FRAMONT on request together with the KID and the prospectus.</p></div>
+<div class="ans"><p>Performance data is not shown on this page but in the monthly fact sheet, with the related warnings; data for periods under 12 months is not representative. Value Edge has a short history: it has been operating since November 2025 and has applied the SnowWhite strategy since 15 September 2026. The strategy was however developed and verified on orders actually executed in the market rather than on a theoretical backtest: the supporting documentation, including the data perimeter, the calculation methodology and the warnings, is provided by FRAMONT on request together with the KID and the prospectus.</p></div>
 </details>
 <details id="faq-ribasso">
 <summary>Can the instrument make money when equity markets fall?</summary>
@@ -1802,7 +1872,7 @@ span.t-en{display:none}
 <div class="lead-ok" id="lead-ok" tabindex="-1"><b>Request sent.</b> FRAMONT will contact you at the address given.</div>
 <div class="lead-err" id="lead-err"><b>The request was not delivered.</b> Write directly to <a href="mailto:gianluigi.montagner@framontmanagement.com">gianluigi.montagner@framontmanagement.com</a>.</div>
 </form>
-<p class="cta-disc">This page is a marketing communication produced by FRAMONT &amp; Partners Management Ltd. It is not investment advice, a solicitation or an offer to buy or sell any financial instrument. The strategy uses leverage, derivatives and short selling and can lose value rapidly. The instrument is newly issued and has no track record of its own: no performance data is published on this page. Capital is at risk. Read the KID and the prospectus before investing. FRAMONT &amp; Partners Management Ltd is authorised and regulated by the Malta Financial Services Authority as an Alternative Investment Fund Manager.</p>
+<p class="cta-disc">This page is a marketing communication produced by FRAMONT &amp; Partners Management Ltd. It is not investment advice, a solicitation or an offer to buy or sell any financial instrument. The strategy uses leverage, derivatives and short selling and can lose value rapidly. The instrument has a short history and has applied the SnowWhite strategy since 15 September 2026. Performance data is shown only in the monthly fact sheet. Capital is at risk. Read the KID and the prospectus before investing. FRAMONT &amp; Partners Management Ltd is authorised and regulated by the Malta Financial Services Authority as an Alternative Investment Fund Manager.</p>
 </div>
 </section>
 </main>
@@ -1830,7 +1900,7 @@ span.t-en{display:none}
 <div class="f-legal">
 <p><b>Marketing communication.</b> This page is produced and published by FRAMONT &amp; Partners Management Ltd. It does not constitute investment advice, a personal recommendation, a solicitation or an offer to buy or sell any financial instrument. Before any investment decision, read the Key Information Document and the prospectus and consider independent advice from a licensed adviser.</p>
 <p><b>Leverage, derivatives and short selling.</b> The strategy may use leverage up to the limits set in the trading mandate, futures and options including written positions, and short positions in shares. These instruments are volatile, can lose value rapidly and can generate losses larger than the amount initially committed to a single position.</p>
-<p><b>Strategy development and absence of a track record.</b> The strategy applied to the segregated portfolio was developed and verified on orders actually executed in the market and not on a retrospective simulation. The instrument is nonetheless newly issued and has no track record of its own: no past performance data is published on this page. The supporting documentation, including the data perimeter, the calculation methodology and the related warnings, is provided by FRAMONT on request. Any previous operating experience relates to a context different from that of the instrument and is not an indication of future results.</p>
+<p><b>Strategy development and instrument history.</b> The strategy applied to the segregated portfolio was developed and verified on orders actually executed in the market and not on a retrospective simulation. The instrument nonetheless has a short history and has applied the SnowWhite strategy since 15 September 2026. Performance data is not shown on this page but in the monthly fact sheet, with the related warnings; data for periods under 12 months is not representative. The supporting documentation, including the data perimeter, the calculation methodology and the related warnings, is provided by FRAMONT on request. Any previous operating experience relates to a context different from that of the instrument and is not an indication of future results.</p>
 <p><b>Regulated entity.</b> FRAMONT &amp; Partners Management Ltd is licensed by the Malta Financial Services Authority under the Investment Services Act, 1994 (Chapter 370 of the Laws of Malta) and qualifies as a UCITS Management Company under the UCITS Directive and as an Alternative Investment Fund Manager under the AIFMD. A copy of the licence is available on the MFSA website, www.mfsa.mt. The MFSA is at Triq l-Imdina, Zone 1, Central Business District, Birkirkara, CBD 1010, Malta.</p>
 <p><b>Roles.</b> Giovanni Zibordi is the developer of the SnowWhite strategy and provides support services for order execution under a Trading Authority. He is not the manager of the instrument and does not provide investment advice. Investment decisions, risk management and regulatory responsibility sit with FRAMONT &amp; Partners Management Ltd. The strategy developer receives a share of the portfolio's performance fee: this is a conflict of interest and is disclosed on this page.</p>
 <p><b>Distribution.</b> This communication is directed at persons in jurisdictions where its distribution is permitted. It is not directed at residents of the United States of America or at any person in a jurisdiction where such distribution is restricted. Recipients are responsible for compliance with applicable local law.</p>
