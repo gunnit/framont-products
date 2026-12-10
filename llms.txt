@@ -71,6 +71,8 @@ Fund Rules (Regolamento di Gestione) or Offering Supplement and Offering Memoran
 - [AIF, AMC or ETI: which wrapper fits your strategy](https://access.framontmanagement.com/articles/choose-aif-amc-or-eti.html)
 - [Launching below EUR 20m: the routes that actually work](https://access.framontmanagement.com/articles/launch-investment-vehicle-under-20m.html)
 - [Malta: AIFM setup, notification and distribution](https://access.framontmanagement.com/articles/malta-aifm-setup-notification-distribution.html)
+- [How to Read an ETI Fact Sheet](https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html): NAV versus exchange price, spread, volatility and drawdown, notional exposures and costs, and what only the KID can confirm
+- [What Is a Long/Short Strategy?](https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html): short positions, gross and net exposure, leverage, and why non-directional does not mean low risk
 - [Insights hub](https://access.framontmanagement.com/articles/)
 
 ## Guide (Italiano)
@@ -84,6 +86,8 @@ Fund Rules (Regolamento di Gestione) or Offering Supplement and Offering Memoran
 - [FIA, AMC o ETI: quale involucro si adatta alla tua strategia](https://access.framontmanagement.com/articles/it/scegliere-aif-amc-o-eti.html)
 - [Lanciare sotto i 20 milioni: le vie che funzionano davvero](https://access.framontmanagement.com/articles/it/lanciare-veicolo-investimento-sotto-20m.html)
 - [Malta: AIFM, notifica e distribuzione](https://access.framontmanagement.com/articles/it/aifm-malta-setup-notifica-distribuzione.html)
+- [Come leggere il factsheet di un ETI](https://access.framontmanagement.com/articles/it/come-leggere-factsheet-eti.html)
+- [Cos'è una strategia long/short?](https://access.framontmanagement.com/articles/it/cos-e-una-strategia-long-short.html)
 - [Hub Insights in italiano](https://access.framontmanagement.com/articles/it/)
 
 ## Editorial standards
