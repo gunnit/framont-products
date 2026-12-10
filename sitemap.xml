@@ -6,13 +6,13 @@
   </url>
   <url>
     <loc>https://access.framontmanagement.com/articles/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/"/>
   </url>
   <url>
     <loc>https://access.framontmanagement.com/articles/it/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/"/>
   </url>
@@ -185,6 +185,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/malta-aifm-setup-notification-distribution.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/aifm-malta-setup-notifica-distribuzione.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/malta-aifm-setup-notification-distribution.html"/>
+  </url>
+  <url>
+    <loc>https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/come-leggere-factsheet-eti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html"/>
+  </url>
+  <url>
+    <loc>https://access.framontmanagement.com/articles/it/come-leggere-factsheet-eti.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/come-leggere-factsheet-eti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/how-to-read-an-eti-factsheet.html"/>
+  </url>
+  <url>
+    <loc>https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/cos-e-una-strategia-long-short.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html"/>
+  </url>
+  <url>
+    <loc>https://access.framontmanagement.com/articles/it/cos-e-una-strategia-long-short.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/cos-e-una-strategia-long-short.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html"/>
   </url>
   <url>
     <loc>https://access.framontmanagement.com/it/eti/erere-quant-income/</loc>

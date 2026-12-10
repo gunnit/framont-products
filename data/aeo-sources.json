@@ -28,7 +28,7 @@
       "source_type": "primary-law",
       "jurisdiction": "EU",
       "as_of": "2014-11-26",
-      "supports": ["kid-purpose", "kid-three-pages", "kid-pre-contractual-delivery", "kid-scope-priip"],
+      "supports": ["kid-purpose", "kid-three-pages", "kid-pre-contractual-delivery", "kid-scope-priip", "kid-separate-from-marketing"],
       "languages": ["en", "it"],
       "access": { "automated": "bot-protected" },
       "last_checked": "2026-08-25"
@@ -93,7 +93,7 @@
       "source_type": "primary-law",
       "jurisdiction": "EU",
       "as_of": "2011-06-08",
-      "supports": ["aif-definition", "aifm-duties", "aifm-authorisation", "sub-threshold-managers", "professional-marketing-passport"],
+      "supports": ["aif-definition", "aifm-duties", "aifm-authorisation", "sub-threshold-managers", "professional-marketing-passport", "leverage-definition"],
       "languages": ["en", "it"],
       "access": { "automated": "bot-protected" },
       "last_checked": "2026-08-25"
@@ -132,7 +132,7 @@
       "source_type": "primary-law",
       "jurisdiction": "EU",
       "as_of": "2012-12-19",
-      "supports": ["depositary-duties", "aif-valuation", "leverage-calculation"],
+      "supports": ["depositary-duties", "aif-valuation", "leverage-calculation", "leverage-ratio-exposure-nav", "gross-and-commitment-methods"],
       "languages": ["en", "it"],
       "access": { "automated": "bot-protected" },
       "last_checked": "2026-08-25"
@@ -285,6 +285,61 @@
       "note": "Figures used: 888 algorithmic strategies developed and backtested on the Quantopian platform, each with at least six months of out-of-sample performance; the backtest Sharpe ratio explained less than 2.5 per cent of the variation in out-of-sample Sharpe (R-squared below 0.025).",
       "access": { "automated": "bot-protected" },
       "last_checked": "2026-08-25"
+    },
+    {
+      "id": "eu-mifid2-2014-65-art24",
+      "title": "Directive 2014/65/EU (MiFID II), Article 24(3) — information fair, clear and not misleading; marketing communications clearly identifiable as such",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/65/oj/eng",
+      "source_type": "primary-law",
+      "jurisdiction": "EU",
+      "as_of": "2014-05-15",
+      "supports": ["marketing-communication-identifiable", "information-fair-clear-not-misleading"],
+      "languages": ["en", "it"],
+      "access": { "automated": "bot-protected" },
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "eu-ssr-236-2012",
+      "title": "Regulation (EU) No 236/2012 on short selling and certain aspects of credit default swaps, Article 2(1)(b) — definition of short sale",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/236/oj/eng",
+      "source_type": "primary-law",
+      "jurisdiction": "EU",
+      "as_of": "2012-03-14",
+      "supports": ["short-sale-definition", "short-sale-excludes-derivatives"],
+      "languages": ["en", "it"],
+      "note": "Article 2(1)(b): a short sale of a share or debt instrument is a sale of an instrument the seller does not own when agreeing to sell, including where it has borrowed or agreed to borrow it; entry into a futures or other derivative contract to sell at a future date is expressly excluded. Text checked on EUR-Lex on 10 December 2026.",
+      "access": { "automated": "bot-protected" },
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "framont-value-edge-factsheet-2026-11",
+      "title": "Value Edge · SnowWhite Strategy — monthly fact sheet, November 2026, retail investor version (data as at 30 November 2026)",
+      "publisher": "FRAMONT & Partners Management Ltd (portfolio manager)",
+      "url": "https://access.framontmanagement.com/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-it.pdf",
+      "source_type": "manager-marketing-communication",
+      "jurisdiction": "MT",
+      "as_of": "2026-11-30",
+      "supports": ["value-edge-identifiers", "value-edge-nav-and-exchange-price", "value-edge-bid-ask-spread", "value-edge-fees-factsheet", "value-edge-volatility-drawdown", "value-edge-notional-exposures", "value-edge-strategy-change-date", "value-edge-position-stop-and-max-leverage"],
+      "languages": ["en", "it"],
+      "note": "A marketing communication, not a governing document. Used only for data points labelled Framont example, each pointed back to the KID and prospectus. Bid and ask prices quoted are as at 1 December 2026. English edition: https://access.framontmanagement.com/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf",
+      "access": { "automated": "ok" },
+      "last_checked": "2026-12-10"
+    },
+    {
+      "id": "framont-value-edge-product-page",
+      "title": "Value Edge · SnowWhite Strategy — product page (Value Edge Segregated Portfolio, ISIN DE000AMC0BZ5)",
+      "publisher": "FRAMONT & Partners Management Ltd (portfolio manager)",
+      "url": "https://access.framontmanagement.com/it/eti/value-edge-snowwhite/",
+      "source_type": "manager-product-page",
+      "jurisdiction": "MT",
+      "as_of": "2026-12-03",
+      "supports": ["value-edge-objective-non-directional", "value-edge-max-drawdown-stated", "value-edge-mandate-exposure-limit", "value-edge-costs-in-kid", "value-edge-short-history"],
+      "languages": ["en", "it"],
+      "note": "Framont's own product page, never the sole evidence for a structure claim. Every use is labelled Framont example and points to the KID and prospectus. English page: https://access.framontmanagement.com/eti/value-edge-snowwhite/",
+      "access": { "automated": "ok" },
+      "last_checked": "2026-12-10"
     }
   ]
 }

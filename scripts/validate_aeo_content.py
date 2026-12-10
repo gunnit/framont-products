@@ -60,6 +60,8 @@ ARTICLE_PAIRS = [
     ("articles/choose-aif-amc-or-eti.html", "articles/it/scegliere-aif-amc-o-eti.html"),
     ("articles/launch-investment-vehicle-under-20m.html", "articles/it/lanciare-veicolo-investimento-sotto-20m.html"),
     ("articles/malta-aifm-setup-notification-distribution.html", "articles/it/aifm-malta-setup-notifica-distribuzione.html"),
+    ("articles/how-to-read-an-eti-factsheet.html", "articles/it/come-leggere-factsheet-eti.html"),
+    ("articles/what-is-a-long-short-strategy.html", "articles/it/cos-e-una-strategia-long-short.html"),
 ]
 
 # Utility routes that must be readable without running JavaScript.

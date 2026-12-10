@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/assets/analytics.js"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is a Long/Short Strategy? Short Positions, Leverage and Exposure | Framont Access Insights</title>
+<meta name="description" content="A plain-language guide to long/short strategies: how a short position is opened, what gross exposure, net exposure and leverage are, why non-directional does not mean low risk, and the questions to ask before investing.">
+<meta name="theme-color" content="#001F42">
+<link rel="canonical" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html">
+<link rel="alternate" hreflang="en" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html">
+<link rel="alternate" hreflang="it" href="https://access.framontmanagement.com/articles/it/cos-e-una-strategia-long-short.html">
+<link rel="alternate" hreflang="x-default" href="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Framont Access">
+<meta property="og:url" content="https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html">
+<meta property="og:title" content="What Is a Long/Short Strategy?">
+<meta property="og:description" content="Short positions, leverage, gross and net exposure: how a long/short strategy works and why non-directional does not mean low risk.">
+<meta property="og:image" content="https://access.framontmanagement.com/assets/cat-amc.jpg">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:section" content="Strategies">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is a Long/Short Strategy?">
+<meta name="twitter:description" content="Short positions, leverage, gross and net exposure, explained in plain language.">
+<meta name="twitter:image" content="https://access.framontmanagement.com/assets/cat-amc.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="insights.css">
+<script>(function(){var m=window.matchMedia;if('IntersectionObserver' in window&&!(m&&m('(prefers-reduced-motion: reduce)').matches)){var d=document.documentElement;d.classList.add('motion');setTimeout(function(){if(!window.__insightsMotion)d.classList.remove('motion');},2500);}})();</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What Is a Long/Short Strategy?",
+      "description": "A plain-language guide to long/short strategies: short positions, gross and net exposure, leverage, and why non-directional does not mean low risk.",
+      "image": "https://access.framontmanagement.com/assets/cat-amc.jpg",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://access.framontmanagement.com/articles/what-is-a-long-short-strategy.html",
+      "author": { "@type": "Organization", "name": "Framont Access", "url": "https://access.framontmanagement.com/" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Framont & Partners Management Ltd",
+        "logo": { "@type": "ImageObject", "url": "https://www.framontmanagement.com/wp-content/uploads/2024/10/logo-framont-management.svg" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Framont Access", "item": "https://access.framontmanagement.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://access.framontmanagement.com/articles/" },
+        { "@type": "ListItem", "position": 3, "name": "What is a long/short strategy?" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a long and a short position?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A long position gains if the price of the instrument rises and loses if it falls. A short position gains if the price falls and loses if it rises. The loss on a long position is limited to the capital invested in it; the loss on a short position is in theory unlimited, because a price can rise without a ceiling." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a long/short strategy low risk?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. Combining long and short positions can reduce dependence on market direction, but it does not remove risk: positions can lose at the same time, leverage amplifies swings, and short positions lose when the market rises. Risk should be read in the observed volatility, the KID risk indicator and the limits in the prospectus." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is gross exposure?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is the sum of the absolute values of all positions, long and short, relative to assets. A portfolio with long positions of 80% and short positions of 120% of assets has gross exposure of 200% and net exposure of minus 40%." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is selling a future a short sale?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not in the legal sense. Regulation (EU) No 236/2012 defines a short sale as the sale of a share or debt instrument the seller does not own, and expressly excludes entering into a futures or other derivative contract. Economically, though, a sold future creates a short position: it gains if the underlying falls." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I find an instrument's leverage limits?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In the prospectus or final terms, and for funds in the fund rules or offering memorandum. The fact sheet shows exposures at a date and the KID translates their effect into the risk indicator, but the binding limits sit in the instrument's legal documents." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="topbar-brand" href="../">
+      <img src="https://www.framontmanagement.com/wp-content/uploads/2024/10/logo-framont-management.svg" alt="Framont">
+      <span class="topbar-tag">Access</span>
+    </a>
+    <a class="plain" href="./">Insights</a>
+    <a class="plain" href="it/cos-e-una-strategia-long-short.html" hreflang="it" lang="it">Italiano</a>
+    <a class="cta" href="../#/eti">View ETI products</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-img" style="background-image:url('../assets/cat-amc.jpg');"></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-in">
+    <span class="kicker">Insights · Strategies</span>
+    <h1>What Is a Long/Short Strategy?</h1>
+    <p class="standfirst">How you make money when a price falls, what gross exposure, net exposure and leverage are, and why a strategy that does not depend on market direction can still swing a great deal.</p>
+    <div class="meta"><span>Published <strong>10 December 2026</strong></span><span><strong>8 min</strong> read</span><span>Framont Access</span></div>
+  </div>
+</div>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../">Home</a><span class="sep">/</span><a href="./">Insights</a><span class="sep">/</span><span class="here">What is a long/short strategy?</span>
+</nav>
+
+<div class="byline">
+  <div class="byline-in">
+    <div class="byline-grid">
+      <div><span class="b-label">Written by</span><span class="b-value">Framont Access editorial team</span></div>
+      <div><span class="b-label">Review</span><span class="b-value">Awaiting review</span></div>
+      <div><span class="b-label">Last updated</span><span class="b-value"><time data-review-date datetime="2026-12-10">10 December 2026</time></span></div>
+    </div>
+    <p class="byline-note">Framont &amp; Partners Management acts as portfolio manager to the instruments used as examples and earns fees from them: those passages are labelled <span class="scope" data-scope="framont">Framont example</span>. <a href="/editorial-policy/">Editorial and review policy</a></p>
+  </div>
+</div>
+
+<main class="article">
+  <div class="answer">
+    <div class="answer-label">In two sentences</div>
+    <p>A long/short strategy combines positions that gain when prices rise (long) with positions that gain when prices fall (short), so that the result depends more on the choice of individual positions than on the direction of the market. That does not make it a cautious strategy: short positions lose when the market rises, leverage amplifies gains and losses, and the only way to understand how much an instrument risks is to read its exposures, its observed volatility and the limits set in the binding documents.</p>
+  </div>
+
+  <p class="lead">"Long/short" is a label that covers very different approaches: an equity manager who buys the companies they favour and sells those they consider overvalued, a multi-market portfolio that takes long and short positions on indices, government bonds, currencies and commodities, or a systematic model that is allowed to go short but never does. This guide explains the common building blocks, short positions, gross and net exposure, leverage, and the questions that tell one strategy from another.</p>
+
+  <h2>Long and short, in one sentence each</h2>
+  <p><span class="scope" data-scope="general">General rule</span> Being <strong>long</strong> means holding an exposure that gains when the price rises: the position of someone who buys a share and holds it. Being <strong>short</strong> means holding an exposure that gains when the price falls. The difference is not just one of sign. On a long position the maximum loss is the capital invested in it, because a price cannot fall below zero; on a short position the loss is in theory unlimited, because a price can rise without a ceiling. That is why strategies that sell short work with exit rules and size limits for each position.</p>
+
+  <h2>How a short position is opened</h2>
+  <p><span class="scope" data-scope="general">General rule</span> There are two main routes, and EU law treats them differently.</p>
+  <ul>
+    <li><strong>Short selling securities.</strong> <span class="claim" data-source-id="eu-ssr-236-2012">Regulation (EU) No 236/2012 defines a short sale as the sale of a share or debt instrument that the seller does not own when entering into the agreement to sell, including where it has borrowed or agreed to borrow it for delivery at settlement, and expressly excludes from that definition entry into a futures or other derivative contract<a class="cite" href="https://eur-lex.europa.eu/eli/reg/2012/236/oj/eng" rel="noopener" target="_blank" aria-label="Source: EUR-Lex &mdash; Regulation (EU) No 236/2012 (Short Selling Regulation), Article 2(1)(b)">EUR-Lex</a></span>. In practice: the security is borrowed, sold, and later bought back to be returned. If the price has fallen in the meantime, the difference is the gain, less the cost of the loan.</li>
+    <li><strong>Derivatives.</strong> Selling a future on an index or a government bond, or buying a put option, creates a downside exposure without borrowing anything. Legally it is not a short sale; economically it has the same effect: it gains if the underlying falls and loses if it rises.</li>
+  </ul>
+  <p>The distinction matters when reading documentation: "short sales" and "short positions through derivatives" can appear as separate items, with different limits.</p>
+
+  <h2>Gross exposure, net exposure and leverage</h2>
+  <p><span class="scope" data-scope="general">General rule</span> Three numbers describe almost everything about a long/short portfolio.</p>
+  <ul>
+    <li><strong>Net exposure</strong>: long positions minus short positions, as a percentage of assets. It tells you which way the portfolio leans.</li>
+    <li><strong>Gross exposure</strong>: the sum of the absolute values of long and short positions. It tells you how much market the portfolio controls in total, whatever the direction.</li>
+    <li><strong>Leverage</strong>: <span class="claim" data-source-id="eu-aifmd-2011-61">in the directive on alternative investment fund managers it is any method by which the manager increases the fund's exposure, whether through borrowing of cash or securities, leverage embedded in derivative positions or any other means<a class="cite" href="https://eur-lex.europa.eu/eli/dir/2011/61/oj/eng" rel="noopener" target="_blank" aria-label="Source: EUR-Lex &mdash; Directive 2011/61/EU (AIFMD), Article 4(1)(v)">EUR-Lex</a></span>. <span class="claim" data-source-id="eu-aifmd-l2-231-2013">The delegated regulation expresses it as the ratio between exposure and net asset value and provides two calculation methods: the gross method, which sums the absolute values of all positions, and the commitment method, which takes netting and hedging arrangements into account<a class="cite" href="https://eur-lex.europa.eu/eli/reg_del/2013/231/oj/eng" rel="noopener" target="_blank" aria-label="Source: EUR-Lex &mdash; Commission Delegated Regulation (EU) No 231/2013, Articles 6 to 8">EUR-Lex</a></span>.</li>
+  </ul>
+  <p>A hypothetical example, in round numbers: a portfolio of 100 with long positions of 80 and short positions of 120 has net exposure of minus 40 (it leans to the downside) and gross exposure of 200, twice its assets. If the whole market rose by 5%, the long positions would gain 4 and the short positions would lose 6: the net result would be a loss of 2 on assets. If instead the long positions rose and the short positions fell, both would gain. That is the underlying bet of a long/short strategy: that the choices on individual positions matter more than the common move.</p>
+  <div class="tablewrap">
+    <table class="compare">
+      <thead>
+        <tr><th scope="col">Approach</th><th scope="col">Typical net exposure</th><th scope="col">What drives the result</th><th scope="col">Risk to look at first</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Long only</td><td>Positive, close to 100%</td><td>Mainly market direction</td><td>Broad market falls</td></tr>
+        <tr><td>Directional long/short</td><td>Variable, positive or negative</td><td>The direction chosen and the selection</td><td>Getting the direction wrong, amplified by leverage</td></tr>
+        <tr><td>Market neutral</td><td>Close to zero</td><td>The spread between long and short positions</td><td>Positions that stop offsetting each other</td></tr>
+        <tr><td>Systematic long/cash</td><td>Between zero and positive</td><td>The signal that decides when to be invested</td><td>Signal lag, leverage of the instrument used</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Why non-directional does not mean low risk</h2>
+  <p><span class="scope" data-scope="general">General rule</span> A strategy that does not depend on market direction can have volatility well above that of the market itself. Three reasons: leverage multiplies every move in the individual positions; positions that normally offset each other can move together precisely in moments of stress; and a portfolio that at a given time has a net short exposure loses when the market rises, even if its stated aim is not to depend on the market. "Non-directional" describes the intention over a long horizon, not the behaviour in every month.</p>
+  <p><span class="scope" data-scope="framont">Framont example</span> <span class="claim" data-source-id="framont-value-edge-product-page" data-as-of="2026-12-03">Value Edge, the ETI that hosts the discretionary SnowWhite strategy, states as its objective a return that does not follow equity markets and gives a maximum drawdown considered acceptable of 13%, specifying that objectives describe intent and are neither a promise nor a guarantee<a class="cite" href="/eti/value-edge-snowwhite/" aria-label="Source: FRAMONT &mdash; Value Edge, product page">Product page</a></span>. <span class="claim" data-source-id="framont-value-edge-factsheet-2026-11" data-as-of="2026-11-30">The November 2026 fact sheet reports, since 15 September 2026, annual volatility of about 50% and short notional exposures of 105% to equities and indices and 135% to government bonds<a class="cite" href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf" rel="noopener" target="_blank" aria-label="Source: FRAMONT &mdash; Value Edge, monthly fact sheet November 2026, retail version">Fact sheet</a></span>. Read together, these figures illustrate the point: a non-directional objective can coexist with wide swings and with phases in which the portfolio leans clearly one way.</p>
+
+  <h2>The risk rules to look for</h2>
+  <p><span class="scope" data-scope="general">General rule</span> Because a short position can lose more than its initial value, the quality of a long/short strategy depends heavily on its containment rules. The ones to look for in the documentation are:</p>
+  <ol>
+    <li><strong>Exit from a single position.</strong> At what loss, measured how, a position is closed.</li>
+    <li><strong>Maximum leverage.</strong> What exposure relative to assets is allowed, and by which method it is calculated.</li>
+    <li><strong>Exposure limits.</strong> What they include and what they exclude: a limit that does not count derivatives describes only part of the risk.</li>
+    <li><strong>Liquidity of the instruments.</strong> A short position in an illiquid security can be hard to close when it needs to be.</li>
+    <li><strong>Stated drawdown.</strong> If there is a threshold, is it a limit that forces risk to be cut, or an intention? The difference has to be found in the text.</li>
+  </ol>
+  <p><span class="scope" data-scope="framont">Framont example</span> <span class="claim" data-source-id="framont-value-edge-factsheet-2026-11" data-as-of="2026-11-30">For Value Edge, the fact sheet states that any losing position is closed once it weighs 2% of assets and that the strategy can use leverage of up to 4 times<a class="cite" href="/assets/factsheets/value-edge-snowwhite-factsheet-2026-11-en.pdf" rel="noopener" target="_blank" aria-label="Source: FRAMONT &mdash; Value Edge, monthly fact sheet November 2026, retail version">Fact sheet</a></span>; <span class="claim" data-source-id="framont-value-edge-product-page" data-as-of="2026-12-03">the product page gives an exposure limit of 300% calculated excluding FX, CFDs and derivatives<a class="cite" href="/eti/value-edge-snowwhite/" aria-label="Source: FRAMONT &mdash; Value Edge, product page">Product page</a></span>. An example of a different approach on the same platform is <a href="/eti/heraklit-strategy/">HERAKLIT Strategy ETI</a>: a systematic model that allocates the portfolio between a daily leveraged Nasdaq-100 ETF and cash. Its mandate permits short positions in shares and ETFs, but the current rules do not use them: the leverage comes from the instrument held, not from short selling. In both cases the binding limits are those in the prospectus and the risk profile is the one in the KID.</p>
+
+  <h2>Before you invest: six questions and the document that answers each</h2>
+  <div class="tablewrap">
+    <table class="compare">
+      <thead>
+        <tr><th scope="col">Question</th><th scope="col">Where the answer lives</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>With which instruments are short positions opened: borrowed securities, futures, options?</td><td>Prospectus or final terms &mdash; investment policy and limits</td></tr>
+        <tr><td>What is the maximum leverage allowed, and how is it calculated?</td><td>Prospectus; for funds, the fund rules or offering memorandum</td></tr>
+        <tr><td>What are gross and net exposure today?</td><td>Fact sheet or periodic report, at the date shown</td></tr>
+        <tr><td>How much has the value swung, and how much has it lost at worst?</td><td>Fact sheet; risk indicator and scenarios in the KID</td></tr>
+        <tr><td>What happens to a losing position?</td><td>Strategy description and the manager's risk rules</td></tr>
+        <tr><td>What does it cost, including performance fees?</td><td>KID costs table</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notbox">
+    <div class="n-head">What this guide does not replace</div>
+    <ul>
+      <li>It is a general explanation of how long/short strategies work, not investment advice and not an assessment of whether any instrument is suitable for you.</li>
+      <li>The numerical exposure example is hypothetical and only illustrates the calculation.</li>
+      <li>Data in the Framont examples refers to the documents available on the date below and changes over time. Where they differ, the KID and the prospectus prevail.</li>
+    </ul>
+    <span class="n-date">Checked against the law and documents available on <time datetime="2026-12-10">10 December 2026</time>.</span>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details>
+      <summary>What is the difference between a long and a short position?</summary>
+      <div class="faq-a">A long position gains if the price of the instrument rises and loses if it falls. A short position gains if the price falls and loses if it rises. The loss on a long position is limited to the capital invested in it; the loss on a short position is in theory unlimited, because a price can rise without a ceiling.</div>
+    </details>
+    <details>
+      <summary>Is a long/short strategy low risk?</summary>
+      <div class="faq-a">Not necessarily. Combining long and short positions can reduce dependence on market direction, but it does not remove risk: positions can lose at the same time, leverage amplifies swings, and short positions lose when the market rises. Risk should be read in the observed volatility, the KID risk indicator and the limits in the prospectus.</div>
+    </details>
+    <details>
+      <summary>What is gross exposure?</summary>
+      <div class="faq-a">It is the sum of the absolute values of all positions, long and short, relative to assets. A portfolio with long positions of 80% and short positions of 120% of assets has gross exposure of 200% and net exposure of minus 40%.</div>
+    </details>
+    <details>
+      <summary>Is selling a future a short sale?</summary>
+      <div class="faq-a">Not in the legal sense. Regulation (EU) No 236/2012 defines a short sale as the sale of a share or debt instrument the seller does not own, and expressly excludes entering into a futures or other derivative contract. Economically, though, a sold future creates a short position: it gains if the underlying falls.</div>
+    </details>
+    <details>
+      <summary>Where do I find an instrument's leverage limits?</summary>
+      <div class="faq-a">In the prospectus or final terms, and for funds in the fund rules or offering memorandum. The fact sheet shows exposures at a date and the KID translates their effect into the risk indicator, but the binding limits sit in the instrument's legal documents.</div>
+    </details>
+  </div>
+  <aside class="answer category-overview-link"><a href="/eti/">Explore ETIs and their product pages</a></aside>
+</main>
+
+<section class="products">
+  <div class="products-in">
+    <div class="p-label">On the shelf</div>
+    <h2>Two different approaches on Framont Access</h2>
+    <div class="p-grid">
+      <a class="p-card" href="/eti/value-edge-snowwhite/">
+        <span class="p-tag">Discretionary long/short</span>
+        <span class="p-name">Value Edge · SnowWhite</span>
+        <span class="p-desc">Discretionary multi-market long/short strategy across shares, index and government bond futures, options, currencies and commodities. ISIN DE000AMC0BZ5.</span>
+        <span class="p-more">Product page <span>→</span></span>
+      </a>
+      <a class="p-card" href="/eti/heraklit-strategy/">
+        <span class="p-tag">Systematic Nasdaq-100</span>
+        <span class="p-name">HERAKLIT Strategy ETI</span>
+        <span class="p-desc">Risk-regime model that allocates daily between a daily leveraged Nasdaq-100 ETF and cash. ISIN DE000AMC0D44.</span>
+        <span class="p-more">Product page <span>→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<aside class="nextread">
+  <div class="n-label">Keep reading</div>
+  <a href="how-to-read-an-eti-factsheet.html">
+    <div class="n-title">How to read an ETI fact sheet</div>
+    <div class="n-sub">NAV and exchange price, spread, volatility, notional exposures and costs, line by line.</div>
+  </a>
+  <a href="how-to-evaluate-systematic-strategies.html">
+    <div class="n-title">How to evaluate a systematic strategy before you invest</div>
+    <div class="n-sub">What backtests can (and cannot) tell you, fee mechanics and a due-diligence checklist.</div>
+  </a>
+  <a href="what-is-an-eti.html">
+    <div class="n-title">What is an Exchange Traded Instrument (ETI)?</div>
+    <div class="n-sub">How ETIs are issued and collateralised, and how to buy one through your bank.</div>
+  </a>
+</aside>
+
+<div class="disclaimer">
+  <p>This article is provided for information purposes only and does not constitute investment advice, an offer or a solicitation. Strategies that use leverage, derivatives and short selling can lose value quickly. Exchange Traded Instruments are debt securities of the respective issuer and carry issuer risk. Before any investment decision, read the Key Information Document (KID) and the relevant prospectus or final terms. Investments involve risk, including the possible loss of the entire capital invested. Portfolio management of the referenced instruments is performed by Framont &amp; Partners Management Ltd, an AIFM authorised by the MFSA. Capital at risk.</p>
+</div>
+
+<footer class="sitefooter">
+  <div class="sitefooter-in">
+    <span>© 2026 Framont Group. All rights reserved. · Licensed by the MFSA</span>
+    <span class="foot-links">
+      <a href="../">Framont Access</a>
+      <a href="./">Insights</a>
+      <a href="https://www.iubenda.com/privacy-policy/85437556" target="_blank" rel="noopener">Privacy Policy</a>
+    </span>
+  </div>
+</footer>
+
+<script src="insights.js"></script>
+</body>
+</html>
